@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "breachtrace"
+version = "0.1.0"
+description = "BreachTrace Analyzer: Supporting digital forensic evidence validation, hashing, timeline normalization, and reporting utility."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+dependencies = []
+
+[project.optional-dependencies]
+forensics = [
+    "regipy>=5.0.0",
+    "python-evtx>=0.7.4",
+    "LnkParse3>=1.4.0",
+]
+reporting = [
+    "matplotlib>=3.8.0",
+    "python-docx>=1.1.0",
+    "reportlab>=4.0.0",
+    "pypdf>=4.0.0",
+]
+dev = [
+    "pytest>=8.0.0",
+]
+
+[project.scripts]
+breachtrace = "breachtrace.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

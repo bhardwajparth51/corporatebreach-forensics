@@ -1,0 +1,40 @@
+{
+  "evidence_id": "EVID-001",
+  "dataset_name": "NIST CFReDS Hacking Case (4Dell Latitude CPi)",
+  "repository": "NIST Computer Forensic Reference Data Sets (CFReDS)",
+  "portal_url": "https://cfreds.nist.gov/",
+  "logical_media_size_bytes": 4871301120,
+  "ewf_stored_md5": "aee4fcd9301c03b3b054623ca261959a",
+  "ewf_verified_md5": "aee4fcd9301c03b3b054623ca261959a",
+  "reference_hash_notes": "NIST CFReDS archive provides SCHARDT.LOG MD5 hashes for split raw DD segments; EWF stream integrity verified against embedded EnCase MD5 digest via ewfverify 20140814 (SUCCESS).",
+  "evidence_items": [
+    {
+      "evidence_id": "EVID-001-S1",
+      "dataset_name": "NIST CFReDS Hacking Case (Segment 1)",
+      "repository": "NIST CFReDS",
+      "source_url": "https://cfreds-archive.nist.gov/images/4Dell%20Latitude%20CPi.E01",
+      "image_filename": "4Dell Latitude CPi.E01",
+      "image_format": "EWF (EnCase 4)",
+      "image_size_bytes": 671094597,
+      "sha256": "96bebe80f00541bf28fbc2ef0b02b580082ee6ad58837e991852ae66f077ec31",
+      "md5": "943243e71eda7481fee7b83f06698993",
+      "acquisition_date": "2026-12-02T16:43:51Z",
+      "reference_hash_available": false,
+      "integrity_status": "Verified via SHA-256/MD5 acquisition hash and ewfverify stream MD5 (aee4fcd9301c03b3b054623ca261959a)"
+    },
+    {
+      "evidence_id": "EVID-001-S2",
+      "dataset_name": "NIST CFReDS Hacking Case (Segment 2)",
+      "repository": "NIST CFReDS",
+      "source_url": "https://cfreds-archive.nist.gov/images/4Dell%20Latitude%20CPi.E02",
+      "image_filename": "4Dell Latitude CPi.E02",
+      "image_format": "EWF (EnCase 4)",
+      "image_size_bytes": 419384951,
+      "sha256": "46bd09821dbb64675e5877d0ad7ec544a571fad5a3fd7fc3f0c3a16278887db5",
+      "md5": "4931253cc91dffdef5867c3dfbd99516",
+      "acquisition_date": "2026-12-02T16:46:57Z",
+      "reference_hash_available": false,
+      "integrity_status": "Verified via SHA-256/MD5 acquisition hash and ewfverify stream MD5 (aee4fcd9301c03b3b054623ca261959a)"
+    }
+  ]
+}

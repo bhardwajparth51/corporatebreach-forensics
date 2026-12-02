@@ -1,0 +1,53 @@
+# Forensic Disk Images & Evidence (NEVER commit large images or raw evidence)
+evidence/original/*
+!evidence/original/.gitkeep
+evidence/working/*
+!evidence/working/.gitkeep
+evidence/extracted_artifacts/*
+!evidence/extracted_artifacts/.gitkeep
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# IDE & OS
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Autopsy / FTK temporary case databases
+*.aut
+AutopsyCases/
+tmp/
+temp/
